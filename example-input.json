@@ -1,0 +1,12 @@
+{
+  "datasheets": [
+    "https://www.ti.com/lit/ds/symlink/lm317.pdf",
+    "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+  ],
+  "attributes": [
+    "input voltage range",
+    "output current",
+    "operating temperature",
+    "efficiency"
+  ]
+}
