@@ -184,3 +184,13 @@ Pay per datasheet parsed. The AI call runs through Apify's OpenRouter integratio
 
 ## Feedback
 Found a wrong result or want a field added? Open an issue in this repository.
+
+## More open data APIs
+
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+
+Same theme:
+- [EU Tender Bid Qualifier: Go/No-Go on TED Tenders](https://github.com/adminglobalcostdata/tender-bid-qualifier)
+- [Privacy Policy & Terms Change Explainer (AI)](https://github.com/adminglobalcostdata/policy-change-explainer)
+- [Company Tech Stack & Hiring Signals from Job Posts](https://github.com/adminglobalcostdata/job-posting-tech-signals)
+- [Podcast & YouTube Sponsor Finder - Ads, Codes](https://github.com/adminglobalcostdata/podcast-youtube-sponsor-finder)
